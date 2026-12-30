@@ -1,0 +1,392 @@
+Final commit 60950c55530617c0378270a0ae6c7e8f830d8d7c
+Base origin/main 1a5d2d05ac17be628e80657acf380f9e0ee24bc5
+Uncommitted files: 0
+Python 3.12.3, Node v24.13.0, macOS 27.3.1
+
+$ python3 experiments/course-levels/courses.py --check
+203 courses in web/courses.html
+exit 0
+
+$ python3 experiments/course-levels/test_courses.py
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.010s
+
+OK
+exit 0
+
+$ node experiments/course-levels/test_model.cjs
+Course model: worked examples passed
+exit 0
+
+$ node experiments/course-levels/test_page.mjs
+ok    opens on course 35 with thickness first
+ok    a mouse drag sets the course at the pointer, up to the last one measured
+ok    the keyboard reaches every course and stops at both ends
+ok    words, slider and picture agree with the table for every course
+ok    a thickness that rests on a doubtful level says so
+ok    equal time gives equal volume, and pause holds the level
+ok    playing ends at the last measured course
+ok    with reduced motion the level moves in still steps
+ok    a finger drags the handle, taps a level and still scrolls the page
+ok    the table opens from the keyboard and keeps the missing corner blank
+ok    a screen reader gets one named slider and no loose chart text
+ok    without scripts the words, the source and the table remain and nothing overlaps
+ok    the words keep clear of the source while the picture is missing
+ok    Escape closes the phone menu and returns to its button
+ok    the picture follows the window without errors
+ok    nothing overflows or collides at 320 px
+ok    nothing overflows or collides at 390 px
+ok    nothing overflows or collides at 640 px
+ok    nothing overflows or collides at 768 px
+ok    nothing overflows or collides at 1024 px
+ok    nothing overflows or collides at 1280 px
+ok    nothing overflows or collides at 1600 px
+ok    the two volume pages link to each other and reach the same share
+23 of 23 passed in Chrome/159.0.8154.113
+exit 0
+
+$ python3 -m unittest scripts.test_homepage
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.075s
+
+OK
+exit 0
+
+$ python3 scripts/homepage.py --check --base origin/main
+Review these records and any other progress from the diff:
+bedrock Bedrock & courses
+river River transport
+clock Whole build
+edge Recessed edge ramps
+lever Lever and cribbing
+weight Descending counterweight
+water Dampened haul roads
+float A water-filled lift shaft
+transfer A ramp followed by levers
+hybrid Service roads and local lifting rigs
+service Ramps for supplies rather than blocks
+void A construction opening above the gallery
+levels Petrie’s course levels
+Homepage: {'all': 33, 'project': 5, 'untested': 7, 'challenged': 5, 'falsified': 0, 'questions': 51} 92 sources
+exit 0
+
+$ python3 scripts/homepage.py --check --pr-event /tmp/giza-review/mine/event.json
+Review these records and any other progress from the diff:
+bedrock Bedrock & courses
+river River transport
+clock Whole build
+edge Recessed edge ramps
+lever Lever and cribbing
+weight Descending counterweight
+water Dampened haul roads
+float A water-filled lift shaft
+transfer A ramp followed by levers
+hybrid Service roads and local lifting rigs
+service Ramps for supplies rather than blocks
+void A construction opening above the gallery
+levels Petrie’s course levels
+Homepage impact: updated
+Homepage: {'all': 33, 'project': 5, 'untested': 7, 'challenged': 5, 'falsified': 0, 'questions': 51} 92 sources
+exit 0
+
+$ python3 scripts/sitemap.py --check
+14 public pages in web/sitemap.xml
+exit 0
+
+$ python3 -m unittest research.test_catalog
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.276s
+
+OK
+exit 0
+
+$ python3 research/catalog.py --check --base origin/main
+92 source records, 431 project files
+exit 0
+
+$ python3 -m unittest competition.test_screen
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK
+exit 0
+
+$ node test_interior.cjs
+38070 rays passed. Default scenario: {
+  rock: [ 0, 20, 101.33200000000001, 48.63936 ],
+  rockDensity: 2.4,
+  voidOn: false,
+  built: 2123456.392860544,
+  hill: 468338.2718061228,
+  share: 18.07003765347886,
+  mass: 4883949.703579251,
+  work: 2.0613453760723033,
+  reference: 2.1432429996417324
+}
+No hill 2.1432429996417324
+exit 0
+
+$ cd twin && npm ci --ignore-scripts --no-audit --no-fund && npm test
+
+added 3 packages in 781ms
+
+> test
+> npm run test:gc && node verify.js && node module-test.js && node replay-test.js && node yard-test.js && node ascent-test.js && node test-world.js && node test-delivery.js && node test-variants.js && node guide-screen.js && node test-charters.js && node test-search.js && node test-water.js && node ../native/test.mjs && node ../native/test-camp.mjs && node ../native/test-up.mjs
+
+
+> test:gc
+> node gc/capstan/check.mjs && node gc/crew/test.js && node gc/test.js && node gc/sweep.js --check
+
+240 force and moment balances verified
+1737 feasible speed checks vs bisection, duration inverses, limit cases and layout replay passed
+GC · 6 scenes, eight fixed links and full-scale masonry, static controls, negative cases and 1,000 virtual-work samples passed.
+Verified 203 survey rises in the separate comparison.
+[
+  {
+    stroke_m: 0.6,
+    one_stroke: 80,
+    strokes_with_reset_each_course: 330
+  },
+  {
+    stroke_m: 0.65,
+    one_stroke: 104,
+    strokes_with_reset_each_course: 303
+  },
+  {
+    stroke_m: 0.7,
+    one_stroke: 133,
+    strokes_with_reset_each_course: 274
+  }
+]
+1146 {
+  haul: { count: 288, within: 205, outside: 83 },
+  ramp: { count: 480, within: 228, outside: 252 },
+  lift: { count: 72, within: 57, outside: 15 },
+  tip: { count: 54, within: 6, outside: 48 },
+  steps: { count: 72, within: 29, outside: 43 },
+  carrier: {
+    count: 180,
+    minimum_peak_N: 15245.338596959426,
+    maximum_peak_N: 140217.1795408414,
+    minimum_clearance_m: 1.7054360251141434
+  }
+}
+0 1 false 100.00 250.0 28.9
+0 1 true 91.99 62.8 204.5
+0 2 false 100.00 250.0 14.4
+0 2 true 100.00 65.7 102.3
+7 1 false 100.00 250.0 46.3
+7 1 true 39.58 39.3 222.1
+7 2 false 100.00 250.0 23.1
+7 2 true 100.00 65.7 163.8
+{
+  strokes: 113,
+  call_delay_s: 0,
+  reset_s: 0,
+  serial_hours: 17.820366442551297,
+  operator_hours: 142.56293154041037
+} {
+  strokes: 113,
+  call_delay_s: 10,
+  reset_s: 120,
+  serial_hours: 22.181477553662408,
+  operator_hours: 177.45182042929926
+}
+Level order, beam breadths, both sequences, volume integration, containment, energy and crew checks passed.
+Idealized doorway, wall courses, support planes, joints, static force and moment balance and central column passed
+Plate XIII mean heights, joint closure and north-wall rise checked
+62 spans, 124 joint cases and 12462 course comparisons passed
+Replay: 12 logs, reversible, totals and ramp geometry match
+┌─────────┬────────────┬────────┬────────────────────┬────────────────────┬────────────────────┐
+│ (index) │ id         │ placed │ seconds            │ input_J            │ worker_hours       │
+├─────────┼────────────┼────────┼────────────────────┼────────────────────┼────────────────────┤
+│ 0       │ 'craft'    │ 30     │ 1926.7533811251378 │ 880388.95392       │ 11.774603995764732 │
+│ 1       │ 'adaptive' │ 30     │ 2695.8219909015024 │ 1682846.95392      │ 16.47446772217585  │
+│ 2       │ 'cautious' │ 30     │ 2745.687232265076  │ 1331648.9539199998 │ 16.77919975273102  │
+└─────────┴────────────┴────────┴────────────────────┴────────────────────┴────────────────────┘
+Yard checks passed
+Skids 4 1138.7416666673607 2435469.4512797478 358.19294460010434 58
+Rollers 6 1475.6000000049833 2274973.633957348 504.7869703986231 123
+Wet track 10 1796.5083333424027 2472822.277648657 797.9809935183825 155
+Tackle geometry, travel, work, ground contact, traction, brake and overload tests passed
+frame [ '5.00', '2.22', '6.00' ] 7654 [ 10.716666666666699, 'waypoint', 'lintel' ]
+logs [ '14.88', '0.61', '5.87' ] 2861 [ 10.216666666666727, 'release', 'deck' ]
+float [ '6.00', '2.76', '9.00' ] 0 [ 0, 'valve', 'pool' ]
+corner [ '-62.83', '-72.61', '-27.43' ] 20750 [ 0, 'pull', 'sled' ]
+A [ '28.99', '1.33', '6.00' ] 159830 [ 0, 'pull', 'sled' ]
+B [ '8.47', '0.45', '13.51' ] 115186 [ 81.46666666667757, 'release', 'sled' ]
+C [ '27.06', '0.84', '6.00' ] 137002 [ 0, 'pull', 'sled' ]
+D [ '1.73', '0.57', '5.95' ] 1440 [ 3.0083333333333253, 'release', 'lever' ]
+E [ '26.80', '0.86', '6.00' ] 135974 [ 0, 'pull', 'sled' ]
+F [ '26.80', '0.86', '6.00' ] 135974 [ 0, 'pull', 'sled' ]
+G [ '28.96', '1.03', '5.92' ] 151442 [ 0, 'pull', 'sled' ]
+H [ '31.87', '1.38', '6.00' ] 177981 [ 59.183333333330616, 'release', 'sled' ]
+I [ '3.01', '2.11', '5.90' ] 40828 [ 0, 'rope', '' ]
+Workshop tests passed
+A At target · settled 4796.77 s 73.30 m up 0.13 m offset
+B At target · settled 2631.61 s 73.30 m up 0.13 m offset
+C Incomplete · plan ended 15.73 s -0.00 m up 63.23 m offset
+D Incomplete · plan ended 24.97 s 0.00 m up 65.02 m offset
+E Stalled · short of target 604.03 s 0.18 m up 443.86 m offset
+F Stalled · short of target 604.03 s 0.18 m up 443.86 m offset
+G Stalled · short of target 4245.02 s 43.91 m up 67.61 m offset
+H At target · settled 2206.27 s 73.30 m up 0.13 m offset
+I At target · guided 1065.61 s 73.30 m up 0.00 m offset
+B 48 {} At target · guided 73.300
+B 10 {} Stalled · crew force 0.000
+J 48 {} At target · guided 73.300
+J 48 { riders: 48 } Stalled · need 59 riders 0.000
+J 48 { riders: 58 } Stalled · need 59 riders 0.000
+J 48 { riders: 59 } At target · guided 73.300
+J 60 { post: 0.15 } Stalled · need 67 riders 0.000
+K 48 {} Stopped · water levels equal 0.000
+K 48 { head: 73.3 } Stopped · water levels equal 71.027
+K 48 { head: 80 } At target · guided 73.300
+┌─────────┬─────────────────────┬────────┬─────────┬───────────┬──────────┐
+│ (index) │ setup               │ kN     │ workers │ forceGate │ lineGate │
+├─────────┼─────────────────────┼────────┼─────────┼───────────┼──────────┤
+│ 0       │ 'direct ideal'      │ 27.149 │ 136     │ false     │ false    │
+│ 1       │ 'two ideal'         │ 13.575 │ 68      │ false     │ false    │
+│ 2       │ 'four ideal'        │ 6.787  │ 34      │ true      │ true     │
+│ 3       │ 'four rotating'     │ 7.364  │ 37      │ true      │ true     │
+│ 4       │ 'four sliding 0.02' │ 8.175  │ 41      │ true      │ true     │
+│ 5       │ 'four sliding 0.04' │ 9.798  │ 49      │ false     │ true     │
+│ 6       │ 'four sliding 0.05' │ 10.707 │ 54      │ false     │ true     │
+│ 7       │ 'four sliding 0.1'  │ 16.39  │ 82      │ false     │ false    │
+└─────────┴─────────────────────┴────────┴─────────┴───────────┴──────────┘
+Sliding friction ceiling, force only 0.03771635255949441
+C 48 At target · guided 1230 73.30
+D 48 Lever crew overloaded 215 2.00
+D 52 At target · guided 9780 73.30
+E 48 At target · guided 2398 73.30
+E 48 At target · guided 2588 73.30
+F 48 At target · guided 7023 73.30
+F 48 Water supply exhausted 3562 0.00
+G 60 Handoff stalled 1217 6.00
+G 48 Lever crew overloaded 1253 6.00
+G 55 At target · guided 12097 73.30
+1 undefined pull -0.00 Stalled · short of target
+2 undefined roller · roller · lash · press · pull · pull -0.00 Stalled · short of target
+3 1 stone · lash · pull · pull · pull -0.00 No net displacement
+4 undefined wood · roller · pull · carry · pull · pull -0.00 Stalled · short of target
+5 undefined wood · rope · pull · pull · pull -0.00 No net displacement
+6 1 roller · lash · stone · lash · plank · pin · roller · rope · pull · press · press · pull · pull · pull -0.00 No net displacement
+7 undefined plank · lash · plank · press · pull · pull · pull -0.00 No net displacement
+8 undefined stone · rope · pull · pull -0.00 No net displacement
+9 1 stone · lash · roller · pull · pull · pull -0.00 Stalled · short of target
+10 undefined stone · wood · rope · press · pull · pull -0.00 Stalled · short of target
+11 undefined wood · rope · carry · pull · pull -0.00 Stalled · short of target
+12 1 roller · wood · lash · roller · lash · carry · pull · pull -0.00 Stalled · short of target
+0 near 0 0 0 0 0
+0 far 0 0 0 0 0
+2 near 2922 201 0 1800.0000000000068 200.00000000000153
+2 far 3298.5 201 0 1800.0000000000068 200.00000000000153
+4 near 5480.5 358 433.0680522331436 3210.238752990216 356.6931947766892
+4 far 4371 358 433.0680522331436 3210.238752990216 356.6931947766892
+H 66 No displacement / time limit []
+F 3512 At target · guided [ 433.068, -0, 3210.239, 356.693, 358, 4000 ]
+1 groups Stalled · release ropes [ -60, -72.85002136230469, 57.57500076293945 ]
+6 groups Haul released [ -64.82405090332031, -72.85002136230469, 57.57500076293945 ]
+Probe ended · rise -0.00 m · no delivery credited [ -64.8226547241211, -72.85000610351562, 57.577476501464844 ]
+{ timber: 0 } Stock exhausted · no span added 0 0 0 3 0 0
+{ timber: 150 } Stock exhausted · no span added 34 101 144.18089205627348 138.69705070880812 20760.116666666665 34264308.28963281
+{ crew: 24 } Survey blocked · Crew cannot overcome level friction 0 0 0 3 0 0
+{} At target · settled 169 602 888.32874098102 724.9091415364917 485706.93333333335 976451215.6804744
+exit 0
+
+$ python3 sprint/schedule.py
+Valid 47 64-lane 28 direct filter 15
+cap_4 50.84 95.32 286.02 [0, 0, 34]
+cap_8 25.46 47.75 143.31 [0, 0, 45]
+cap_16 13.37 24.03 143.31 [0, 9, 46]
+cap_64 10.97 12.64 143.31 [0, 37, 46]
+fast 16.85 31.59 94.78 [0, 1, 47]
+slow 51.44 89.62 269.11 [0, 0, 34]
+8 revision First Stone 63.64
+9 revision Mud-Clay Ladder 47.75
+11 revision Serpent Ladder 47.89
+14 revision Ladder of Weaving Stone 47.74
+15 revision Ramp-Siphon Lattice 47.8
+17 revision Rising Tilted Lanes 95.47
+18 revision Slope-Sliding Grid 47.75
+20 revision Khufu Slide 31.83
+22 invalid None None
+26 revision KhufuRise 63.66
+27 revision Sliding Ladder Core 47.75
+28 revision Rising Stone Lattice 47.75
+29 revision Rising Earth Ladder 47.74
+38 revision Build 57.3
+39 revision Khufu Ladder 47.8
+45 invalid None None
+47 invalid None None
+49 revision Ground-piled spiral 47.85
+exit 0
+
+$ node expedition/routes.mjs
+┌─────────┬──────┬─────┬───────────┬────────────────────┬────────────────────┬────────────────────┐
+│ (index) │ lane │ leg │ face      │ height             │ inset              │ centerHead         │
+├─────────┼──────┼─────┼───────────┼────────────────────┼────────────────────┼────────────────────┤
+│ 0       │ 1    │ 1   │ 'stone'   │ 13.970475675599381 │ 1.9000000000000092 │ 2.0189318280503805 │
+│ 1       │ 3    │ 1   │ 'ballast' │ 13.970475675599388 │ 1.9000000000000181 │ 2.018931828050392  │
+│ 2       │ 2    │ 2   │ 'ballast' │ 36.97504295227648  │ 1.900000000000027  │ 2.018931828050403  │
+│ 3       │ 4    │ 2   │ 'stone'   │ 36.97504295227648  │ 1.8999999999999986 │ 2.018931828050367  │
+│ 4       │ 1    │ 3   │ 'ballast' │ 55.915347057721974 │ 1.90000000000002   │ 2.0189318280503943 │
+│ 5       │ 3    │ 3   │ 'stone'   │ 55.915347057721974 │ 1.9000000000000128 │ 2.0189318280503854 │
+│ 6       │ 2    │ 4   │ 'stone'   │ 71.50942954109277  │ 1.9000000000000057 │ 2.018931828050376  │
+│ 7       │ 4    │ 4   │ 'ballast' │ 71.50942954109277  │ 1.90000000000002   │ 2.0189318280503943 │
+└─────────┴──────┴─────┴───────────┴────────────────────┴────────────────────┴────────────────────┘
+{
+  length: 93.20821114579981,
+  margin: 755.076616746177,
+  threshold: 59,
+  resetForce: 897.5703223073974,
+  resetJ: 83660.92411983148,
+  climbJ: 3020106.6,
+  cycle: 632.7255969938848,
+  climbSeconds: 629.188875,
+  minCohorts: 2,
+  hourly: 5.689670241102627
+} [
+  {
+    tonnes: 50.82,
+    endReactionKN: 249.27210000000002,
+    ballastRiders: 1154,
+    idealRiseMJ: 24.348898728000005
+  },
+  {
+    tonnes: 67.76,
+    endReactionKN: 332.36280000000005,
+    ballastRiders: 1538,
+    idealRiseMJ: 32.46519830400001
+  }
+] 1.7577762619372437 2.2577762619372437
+┌─────────┬────────────────────────────────────────────────┬────────────────────┬───────────┐
+│ (index) │ 0                                              │ 1                  │ 2         │
+├─────────┼────────────────────────────────────────────────┼────────────────────┼───────────┤
+│ 0       │ 'Four haul lanes'                              │ 30                 │ 20        │
+│ 1       │ 'Three haul + one access'                      │ 22.5               │ 20        │
+│ 2       │ 'Add one opposed lift, no bypass'              │ undefined          │ undefined │
+│ 3       │ 'Local 0.5 m recess at crossings'              │ 28.189670241102625 │ 20        │
+│ 4       │ 'Two opposed lifts + recesses'                 │ 33.87934048220525  │ 20        │
+│ 5       │ 'Two lifts, one 3-minute hook for every stone' │ 20                 │ 20        │
+└─────────┴────────────────────────────────────────────────┴────────────────────┴───────────┘
+exit 0
+
+$ git diff --exit-code -- sprint/screen.csv expedition/screen.json
+exit 0
+
+$ /tmp/gizacheck/venv/bin/python -I .github/community.py $(git merge-base origin/main HEAD)
+Community checks passed.
+exit 0
+
+$ git diff --exit-code origin/main -- twin
+exit 0
+
+$ git status --porcelain
+exit 0
+
+Failed checks: 0
